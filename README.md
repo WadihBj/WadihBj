@@ -23,10 +23,10 @@ I'm a Software Engineering student at Concordia University who enjoys building p
 
 | Project | Description |
 | --- | --- |
-| **343 Riders — SOEN 343** | Java and JavaScript bike-sharing system. Contributed to billing, pagination and the operator dashboard. |
-| **ChatHaven / WebGuys — SOEN 341** | Real-time communication platform. Contributed AI chatbot functionality, private messaging and group creation. |
-| **StackOverFlowers — SOEN 342** | Java-based rail-network analysis team project. |
-| **JUnit testing — SOEN 345** | Java unit-testing coursework focused on software verification and quality assurance. |
+| **[343 Riders — SOEN 343](https://github.com/SOEN343-GroupProject/343-riders)** | Java and JavaScript bike-sharing system. Contributed to billing, pagination and the operator dashboard. |
+| **[ChatHaven / WebGuys — SOEN 341](https://github.com/WebGuysTestOrg/-WebGuys-SOEN341_Project_W25-)** | Real-time communication platform. Contributed AI chatbot functionality, private messaging and group creation. |
+| **Stack Overflow — SOEN 342** | Java-based rail-network analysis team project. |
+| **[JUnit testing — SOEN 345](https://github.com/SOEN345-fall25/lab2-junittest-solo-40273558)** | Java unit-testing coursework focused on software verification and quality assurance. |
 | **CampusExchange** | Student marketplace using React and MongoDB; worked on buyer–seller messaging and user/admin dashboards. |
 
 ## Technical Skills
