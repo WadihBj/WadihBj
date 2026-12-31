@@ -1,53 +1,26 @@
-![Wadih Bou Jaoude | Software Engineering Co-op](./assets/profile-banner.svg)
+![Wadih Bou Jaoude | Software Engineering Co-op](https://raw.githubusercontent.com/WadihBj/WadihBj/f0e84b4737535e44520afdc3e0ae67c3dc57347c/assets/profile-banner.svg)
 
-**[Portfolio Website ↗](https://wadih-boujaoude.netlify.app/) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/wadih-bou-jaoude-866a49331/)**
+[Portfolio](https://wadih-boujaoude.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/wadih-bou-jaoude-866a49331/)
 
-Software development · Applied AI · Technology consulting
+I'm a fourth-year Software Engineering Co-op student at Concordia University. At NRC Canada, I build software tools for researchers and automate lab workflows. I'm also a student consultant at 180 Degrees Consulting. Outside of work and school, I enjoy building apps and taking part in hackathons.
 
-## Experience
+## Hackathons
 
-**National Research Council Canada**  
-Software development, industrial process automation, data analysis and enterprise workflows.
-
-**180 Degrees Consulting**  
-Client-focused problem solving, requirements gathering and digital solutions.
-
-## Hackathon Projects
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<h3><a href="https://apps.apple.com/ca/app/cashpilot-aibudget/id6762293488">CashPilot ↗</a></h3>
-<p><strong>3rd place · Published on iOS</strong></p>
-<p>Co-built an AI budgeting app from hackathon prototype to App Store launch.</p>
-</td>
-<td width="33%" valign="top">
-<h3><a href="https://github.com/WadihBj/SAP_Project">LOFO ↗</a></h3>
-<p><strong>ConUHacks X · Public repo</strong></p>
-<p>Web and SMS lost-and-found assistant using React, TypeScript, Flask, Twilio and Supabase.</p>
-</td>
-<td width="33%" valign="top">
-<h3><a href="https://github.com/RalphAzrak/FitMix">FitMix ↗</a></h3>
-<p><strong>McGill CodeJam · Public repo</strong></p>
-<p>SwiftUI outfit-discovery prototype; contributed to the home screen and proposed 3D avatar functionality.</p>
-</td>
-</tr>
-</table>
+- **[CashPilot](https://apps.apple.com/ca/app/cashpilot-aibudget/id6762293488)** — Took third place at a product management hackathon and continued developing our budgeting app until we launched it on the App Store. [Website](https://cashpilot.cash/)
+- **[LOFO](https://github.com/WadihBj/SAP_Project)** — Built a lost-and-found assistant with my team at ConUHacks X. People can submit reports by SMS or on the web, and staff can manage them in a React dashboard. React, TypeScript, Flask, Twilio and Supabase.
+- **[FitMix](https://github.com/RalphAzrak/FitMix)** — Worked on the home screen of an outfit discovery app at McGill CodeJam and proposed a 3D avatar feature. SwiftUI.
 
 ## University Projects
 
-| Project | Description |
+| Project | What I worked on |
 | --- | --- |
-| **[343 Riders · SOEN 343](https://github.com/SOEN343-GroupProject/343-riders)** | Java and JavaScript bike-sharing system. Billing, pagination and operator dashboard. |
-| **[ChatHaven / WebGuys · SOEN 341](https://github.com/WebGuysTestOrg/-WebGuys-SOEN341_Project_W25-)** | Real-time communication platform. AI chatbot, private messaging and group creation. |
-| **Stack Overflow · SOEN 342** | Java-based rail-network analysis team project. |
-| **[JUnit testing · SOEN 345](https://github.com/SOEN345-fall25/lab2-junittest-solo-40273558)** | Java unit testing and software verification. |
-| **CampusExchange** | React and MongoDB student marketplace; buyer–seller messaging and user/admin dashboards. |
+| [343 Riders · SOEN 343](https://github.com/SOEN343-GroupProject/343-riders) | Bike-sharing app: billing, pagination and operator dashboard. Java, JavaScript. |
+| [ChatHaven / WebGuys · SOEN 341](https://github.com/WebGuysTestOrg/-WebGuys-SOEN341_Project_W25-) | Real-time chat app: AI chatbot, private messaging and groups. JavaScript. |
+| Stack Overflow · SOEN 342 | Java rail-network analysis team project. |
+| [JUnit testing · SOEN 345](https://github.com/SOEN345-fall25/lab2-junittest-solo-40273558) | Java unit testing and software verification. |
+| CampusExchange | Student marketplace: buyer–seller messaging and user/admin dashboards. React, MongoDB. |
 
-## Technical Skills
+## Tech Stack
 
-**Languages:** Python · Java · JavaScript · TypeScript · SQL
-
-**Frameworks & tools:** React · Flask · Supabase · MongoDB · Git · Ignition
-
-**Interests:** Full-stack development · Applied AI · Automation · Technology consulting
+- **Languages:** Python, Java, JavaScript, TypeScript, SQL
+- **Tools & frameworks:** React, Flask, Supabase, MongoDB, Git, Ignition
