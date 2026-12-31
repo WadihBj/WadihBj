@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="220" viewBox="0 0 1120 220" role="img" aria-labelledby="title desc">
+  <title id="title">Wadih Bou Jaoude</title>
+  <desc id="desc">Software engineering co-op student at Concordia University. Development, applied AI and technology consulting.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1225"/><stop offset="1" stop-color="#122e50"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#55d6ff"/><stop offset="1" stop-color="#5784fb"/></linearGradient>
+  </defs>
+  <rect width="1120" height="220" rx="16" fill="url(#bg)"/>
+  <path d="M880 0h240v220H760z" fill="#203d62" opacity=".52"/>
+  <path d="M946 0h174v220H824z" fill="#2a4d73" opacity=".42"/>
+  <path d="M785 0L660 220M1000 0L875 220" stroke="#7fb1e3" stroke-opacity=".15" fill="none"/>
+  <rect x="0" y="0" width="1120" height="5" rx="2" fill="url(#line)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="48" y="53" font-size="17" font-weight="bold" letter-spacing="3" fill="#8bdcff">SOFTWARE ENGINEERING CO-OP</text>
+    <text x="45" y="115" font-size="54" font-weight="bold" fill="#f4f8ff">Wadih Bou Jaoude</text>
+    <text x="48" y="153" font-size="20" fill="#c5d7ec">Concordia University  ·  Development  ·  Applied AI</text>
+    <text x="48" y="187" font-size="17" fill="#90b1db">Building practical solutions at the intersection of technology and business.</text>
+    <rect x="938" y="61" width="119" height="98" rx="15" fill="#0b172b" stroke="#69bbf3" stroke-opacity=".8"/>
+    <text x="997" y="123" text-anchor="middle" font-size="37" font-weight="bold" fill="#8bdcff">WB</text>
+  </g>
+</svg>
